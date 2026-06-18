@@ -1,0 +1,12 @@
+CSGUINEE
+Ecoles partenaire : 
+Nom
+addresse 
+site web
+logo
+effectif
+personne contact
+telephone
+
+elevaluation des eleves
+ressource pedagogiques
